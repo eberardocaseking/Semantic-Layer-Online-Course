@@ -1,8 +1,8 @@
 packages:
-- package: godatadriven/dbt_date
-  name: dbt_date
-  version: 0.7.2
-- package: dbt-labs/dbt_utils
-  name: dbt_utils
-  version: 1.0.0
-sha1_hash: 5f06e3f40f4f6bc6804ced342a347169bb935482
+  - name: dbt_utils
+    package: dbt-labs/dbt_utils
+    version: 1.4.1
+  - name: dbt_date
+    package: godatadriven/dbt_date
+    version: 0.7.2
+sha1_hash: 265976df8605838b0b2dd261eac42fbc18af547e
